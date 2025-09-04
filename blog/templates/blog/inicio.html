@@ -1,0 +1,27 @@
+{% load  %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCV</title>
+</head>
+<body>
+    <h1>Hola {{usuario|lower}}</h1>
+    <h1>Longitud: {{usuario|length}}</h1>
+    <h1>Fecha: {{fecha|date:"d/m/y"}}</h1>
+    </br>
+    {% if usuario %}
+        <p>Bienvenido, {{usuario}}</p>
+    {% else %}
+        <p>No has iniciado sesión</p>
+    {% endif %}
+    <ul>
+        {% for producto in productos %}
+            <li>{{producto}}</li>
+        {% endfor %}
+    </ul>
+    </br>
+</body>
+</html>
